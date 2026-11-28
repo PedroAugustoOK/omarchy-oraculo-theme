@@ -4,7 +4,7 @@ Um tema escuro para Omarchy, com superfícies azuladas profundas, texto frio e d
 
 ![Apresentação do tema Oráculo](preview.png)
 
-*Prévia ilustrativa com as cores e um wallpaper do tema.*
+*Paleta e wallpaper do tema.*
 
 Conheça também a versão complementar: [Oráculo Light](https://github.com/PedroAugustoOK/omarchy-oraculo-light-theme).
 
