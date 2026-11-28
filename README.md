@@ -2,9 +2,9 @@
 
 Um tema escuro para Omarchy, com superfícies azuladas profundas, texto frio e detalhes em azul aço.
 
-![Arte de apresentação do tema Oráculo](preview.png)
+![Apresentação do tema Oráculo](preview.png)
 
-*A imagem acima é uma peça de apresentação, não uma captura da área de trabalho.*
+*Prévia ilustrativa com as cores e um wallpaper do tema.*
 
 Conheça também a versão complementar: [Oráculo Light](https://github.com/PedroAugustoOK/omarchy-oraculo-light-theme).
 
