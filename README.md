@@ -2,28 +2,29 @@
 
 A dark Omarchy theme with blue-black surfaces, cool text and a steel-blue accent.
 
-![Oráculo preview](preview.png)
+![Oráculo theme artwork](preview.png)
 
-The preview is original neo-expressionist artwork made for this theme, not a desktop screenshot.
+The preview is original artwork, not a desktop screenshot.
 
-Its light sibling is [Oráculo Light](https://github.com/PedroAugustoOK/omarchy-oraculo-light-theme).
+Part of a pair with [Oráculo Light](https://github.com/PedroAugustoOK/omarchy-oraculo-light-theme).
 
 ## Install
 
 ```bash
 omarchy theme install https://github.com/PedroAugustoOK/omarchy-oraculo-theme
-omarchy theme bg next
 ```
 
-The first command installs and applies the theme. The second cycles through its wallpapers.
+This installs and applies the theme. To apply it later, run `omarchy theme set oraculo`. Use `omarchy theme bg next` to cycle through the three included wallpapers.
 
-## Included
+## What's included
 
-- `colors.toml` — the theme palette.
-- `backgrounds/` — the included wallpapers.
-- Root-level appearance files for Omarchy and the supported applications.
-- `preview.png` — theme artwork.
+- `colors.toml` defines the palette; Omarchy generates application configurations from it.
+- `backgrounds/` contains three wallpapers.
+- `icons.theme` selects `Yaru-blue-dark`, if that icon theme is installed.
+- `unlock.png` contains artwork for compatible lock screens.
+
+Lock-screen behavior depends on the Omarchy version: current versions may use a blurred wallpaper and not display `unlock.png`. The bundled `preview-unlock.png`, when present, illustrates an older lock-screen layout.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+See [LICENSE](LICENSE) for the theme.
